@@ -8,8 +8,8 @@ This wiki is in a work in progress, some parts may be missing. If there is a sec
 be added please let us know.
 
 ## Sections
-[Introduction to the system](https://help.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
+[Introduction to the system](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Introduction-to-the-system)
 
-[Sensor module design specification](https://help.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
+[Sensor module design specification](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Sensor-module-design-spec)
 
-[Addresses for sensor modules](https://help.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
+[Addresses for sensor modules](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Addresses-for-sensor-modules)
