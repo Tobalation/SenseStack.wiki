@@ -9,5 +9,7 @@ be added please let us know.
 
 ## Sections
 [Introduction to the system](https://help.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
+
 [Sensor module design specification](https://help.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
+
 [Addresses for sensor modules](https://help.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
