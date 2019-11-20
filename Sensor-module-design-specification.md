@@ -1,5 +1,7 @@
 ## Working principle
-The sensor module acts as a slave device on the internal I²C bus which responds to data requests from the main module, which acts as a master device. Internally, A sensor module should have variables to store the latest information from it's internal sensing device(s). The stored data should be updated at set intervals within the main loop code of the module. 
+The sensor module acts as a slave device on the internal I²C bus which responds to data requests from the main module, which acts as a master device. Internally, A sensor module should have variables to store the latest information from it's internal sensing device(s). The stored data should be updated at set intervals within the main loop code of the module.
+
+[INSERT SYSTEM DIAGRAM HERE]
 
 ## Program flow
 Firmware Sequence Diagram
@@ -17,8 +19,8 @@ An example reply from a temperature and humidity sensor module would look like t
 
 `$temp^#25.00^$humid^#50.00^`
 
-This reply contains two types of data with one value for each type of data sent
-
+This reply contains two types of data with one value for each type of data sent.
+In this example, a "temp" (temperature) value of 25.00°C and a "humid" (humidity) value of 50.00% are sent to the main module.
 
 ### Control characters
 `$` referred to as `CH_DATA_NAME` is used to specify that the following characters represent the actual type of data that is going to be transmitted (i.e temperature, light intensity, etc.)
@@ -36,3 +38,5 @@ A data value **MUST** have a data type name preceding it.
 With the current implementation of the firmware, data can only be sent in a single request from the main module, this means that there is a **32 character limit (including control characters)** to the data that you can send.
 
 The main module will also only accept ASCII characters being sent to it (C `char` type), any other primitive data type sent to it will result in errors.
+
+It is also a good idea to name data types with as few characters as possible to avoid unnecessary character usage.
