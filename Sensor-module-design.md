@@ -1,8 +1,6 @@
 ## Working principle
 The sensor module acts as a slave device on the internal I²C bus which responds to data requests from the main module, which acts as a master device. Internally, A sensor module should have variables to store the latest information from it's internal sensing device(s). The stored data should be updated at set intervals within the main loop code of the module.
 
-[Overall system diagram]
-
 ## Program flow
 Firmware Sequence Diagram
 ![Flow chart of sensor module firmware](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/blob/master/Wiki/images/Sensor%20node%20flow%20chart.png)
