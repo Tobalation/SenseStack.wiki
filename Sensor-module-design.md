@@ -1,11 +1,11 @@
 ## Working principle
 The sensor module acts as a slave device on the internal I²C bus which responds to data requests from the main module, which acts as a master device. Internally, A sensor module should have variables to store the latest information from it's internal sensing device(s). The stored data should be updated at set intervals within the main loop code of the module.
 
-[INSERT SYSTEM DIAGRAM HERE]
+[Overall system diagram]
 
 ## Program flow
 Firmware Sequence Diagram
-![INSERT DIAGRAM HERE](https://care4catsibiza.org/wp-content/uploads/2016/09/Cat-PNG-Clipart.png)
+![Flow chart of sensor module firmware](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/blob/master/Wiki/images/Sensor%20node%20flow%20chart.png)
 
 Upon startup, the sensor module performs all of its required initialization. Once that is complete, the module joins the I²C bus as a slave device with a certain address (see this [page](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Addresses-for-sensor-modules) for details). Once all setup is complete, the module loops indefinitely, updating it's internal data storage variables while waiting for any requests from the main module. Upon request, the latest data in the module will be sent over to the main module.
 
