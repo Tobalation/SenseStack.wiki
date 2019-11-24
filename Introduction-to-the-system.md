@@ -1,5 +1,9 @@
 ## Basic overview
 
+### System diagram
+
+![System diagram](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/blob/master/Wiki/images/UIOT-HP-SDC%20system%20diagram.png)
+
 The Universal IoT hardware platform consists of two types of devices:
 
 **1. Main modules**
@@ -8,6 +12,7 @@ The Universal IoT hardware platform consists of two types of devices:
 
 A single main module connected to sensor modules is a **node** which acts as a single unit
 to collect data and transmit it to a client.
+
 
 ### The main module
 
