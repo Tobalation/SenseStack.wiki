@@ -12,7 +12,7 @@ be added please let us know.
 ## Sections
 [Introduction to the system](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Introduction-to-the-system)
 
-[Sensor module firmware concept](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Sensor-module-design-specification)
+[Sensor module firmware concept](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Sensor-module-firmware-concept)
 
 [Addresses for sensor modules](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Addresses-for-sensor-modules)
 
