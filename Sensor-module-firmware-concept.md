@@ -13,33 +13,35 @@ The data that is sent over the bus is all string based, only ASCII characters ar
 
 
 ### Example transmission
-An example reply from a temperature and humidity sensor module would look like this
+An example reply from a temperature and humidity sensor module (broken into 4 parts) would look like this:
 
-`$temperature^
-#25.00 c^
-$humidity^
-#50.00 %^`
+`$temperature@`
 
-NOT DONE YET, KEEP EDITING THIS
+`#25.00 c@`
 
-This reply contains two types of data with one value for each type of data sent.
-In this example, a "temp" (temperature) value of 25.00°C and a "humid" (humidity) value of 50.00% are sent to the main module.
+`$humidity@`
+
+`#50.00 %!^`
+
+The transmission is done over the bus 4 times. These 4 chunks contain two data keys with one value for each key.
+In this example, a "temperature" value of 25.00°C and a "humidity" value of 50.00% are sent to the main module.
+
+The sensor module keeps track of how many times it has sent chunks to the main module. The main module simply keeps accepting data until a transmission terminator is sent.
 
 ### Control characters
-`$` referred to as `CH_DATA_NAME` is used to specify that the following characters represent the actual type of data that is going to be transmitted (i.e temperature, light intensity, etc.)
+`$` referred to as `CH_IS_KEY` is used to specify that the following characters represent a key for a type of data that is going to be transmitted (i.e "temperature", "light intensity", etc.)
 
-`#` referred to as `CH_DATA_BEGIN` is used to specify that the following characters represent the value of the previous data type. This value could be numerical or alphabetical, depending on the desired output of the sensor module.
+`#` referred to as `CH_IS_VALUE` is used to specify that the following characters represent the value of the previous data key. This value could be numerical or alphabetical, depending on the desired output of the sensor module.
 
-`^` referred to as `CH_TERMINATOR` is a character used to terminate a field in the transmission
+**Note** that it is recommended to include the unit of the value that is being transmitted, and that all data should be in SI units.
+
+`!` referred to as `CH_TERMINATOR` is a character used to terminate the transmission and let the main module know that there is no more data to be sent.
 
 ***NOTE***
-The terminator character **MUST** be appended to the end of both data type names and actual data values!
-A data value **MUST** have a data type name preceding it. 
+A data key **MUST** have a value be sent after it!
 
 
 ### Limitations
-With the current implementation of the firmware, data can only be sent in a single request from the main module, this means that there is a **32 character limit (including control characters)** to the data that you can send.
+With the current implementation of the firmware, data in each individual I²C transmission can not exceed 32 bytes. This means that there is a **32 character limit (including control characters)** to the information that you can send in one chunk.
 
 The main module will also only accept ASCII characters being sent to it (C `char` type), any other primitive data type sent to it will result in errors.
-
-It is also a good idea to name data types with as few characters as possible to avoid unnecessary character usage.
