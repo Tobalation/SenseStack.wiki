@@ -5,17 +5,22 @@ The sensor module acts as a slave device on the internal I²C bus which responds
 Firmware Sequence Diagram
 ![Flow chart of sensor module firmware](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/blob/master/Wiki/images/Sensor%20node%20flow%20chart.png)
 
-Upon startup, the sensor module performs all of its required initialization. Once that is complete, the module joins the I²C bus as a slave device with a certain address (see this [page](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Addresses-for-sensor-modules) for details). Once all setup is complete, the module loops indefinitely, updating it's internal data storage variables while waiting for any requests from the main module. Upon request, the latest data in the module will be sent over to the main module.
+Upon startup, the sensor module performs all of its required initialization. Once that is complete, the module joins the I²C bus as a slave device with a certain address (see this [page](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Addresses-for-sensor-modules) for details). Once all setup is complete, the module loops indefinitely, updating it's internal data storage variables while waiting for any requests from the main module. Upon request, all the latest data in the module will be sent over to the main module.
 
 
 ## The internal communication protocol
-The data that is sent over the bus is all string based, only ASCII characters are sent. This allows the main module to be able to accept any type of information easily, along with making data transmission from sensor modules more straight forward.
+The data that is sent over the bus is all string based, only ASCII characters are sent. This allows the main module to be able to accept any type of information easily, along with making data transmission from sensor modules more straight forward. The data is sent in chunks of up to 32 bytes (or 32 ASCII characters). Each chunk can represent a key and a value for a data entry.
 
 
 ### Example transmission
 An example reply from a temperature and humidity sensor module would look like this
 
-`$temp^#25.00^$humid^#50.00^`
+`$temperature^
+#25.00 c^
+$humidity^
+#50.00 %^`
+
+NOT DONE YET, KEEP EDITING THIS
 
 This reply contains two types of data with one value for each type of data sent.
 In this example, a "temp" (temperature) value of 25.00°C and a "humid" (humidity) value of 50.00% are sent to the main module.
