@@ -4,6 +4,8 @@ This wiki should contain all the necessary information for building, configuring
 consisting of a main module and sensor module(s) along with all documentation for creating your
 own sensor modules and understanding the system.
 
+For getting started right away, please refer to our [Quick Start Guide](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Quick-start-guide)
+
 ## NOTE!
 
 This wiki is still a work in progress, some parts may be missing or outdated. If there is a section that should
