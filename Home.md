@@ -6,6 +6,8 @@ own sensor modules and understanding the system.
 
 For getting started right away, please refer to our [Quick Start Guide](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Quick-start-guide)
 
+For more detailed usage, see the [User interface guide](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Main-Module-user-interface-guide)
+
 ## NOTE!
 
 This wiki is still a work in progress, some parts may be missing or outdated. If there is a section that should
