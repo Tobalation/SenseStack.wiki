@@ -11,7 +11,7 @@ For getting started right away, please refer to our [Quick Start Guide](https://
 This wiki is still a work in progress, some parts may be missing or outdated. If there is a section that should
 be added or fixed please let us know.
 
-## Sections
+## Sections for developers
 [Introduction to the system](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Introduction-to-the-system)
 
 [Sensor module firmware concept](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Sensor-module-firmware-concept)
