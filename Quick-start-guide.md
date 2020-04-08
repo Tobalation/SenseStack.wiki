@@ -2,6 +2,8 @@
 
 This page is intended to get you started using a newly built node consisting of a main module and sensor module(s).
 
+This guide assumes that you have a node ready to be used. See [this page](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Hardware-design-and-construction) for details on how to build one.
+
 ### Things you will need:
 
 1. A PC running Windows, Linux or MacOS
