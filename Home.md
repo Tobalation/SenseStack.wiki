@@ -20,4 +20,4 @@ be added or fixed please let us know.
 
 [Addresses for sensor modules](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Addresses-for-sensor-modules)
 
-[Hardware Design](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Hardware-design)
+[Hardware design and construction](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Hardware-design)
