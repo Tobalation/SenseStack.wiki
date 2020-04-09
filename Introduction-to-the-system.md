@@ -4,7 +4,7 @@
 
 ![System diagram](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/blob/master/Wiki/images/UIOT-HP-SDC%20system%20diagram.png)
 
-The Universal IoT hardware platform consists of two types of devices:
+The SenseStack platform consists of two types of devices:
 
 **1. Main modules**
 
