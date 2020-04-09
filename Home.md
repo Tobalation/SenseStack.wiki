@@ -1,4 +1,4 @@
-# Welcome to the Universal-IoT-hardware-platform-for-sensor-data-collection wiki!
+# Welcome to the SenseStack wiki!
 
 This wiki should contain all the necessary information for building, configuring and using a node
 consisting of a main module and sensor module(s) along with all documentation for creating your
