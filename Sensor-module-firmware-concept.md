@@ -35,7 +35,9 @@ The sensor module keeps track of how many times it has sent chunks to the main m
 
 **Note** that it is recommended to include the unit of the value that is being transmitted, and that all data should be in SI units.
 
-`!` referred to as `CH_TERMINATOR` is a character used to terminate the transmission and let the main module know that there is no more data to be sent.
+`@` referred to as `CH_MORE` is used to specify that there is more data that will be sent from the sensor module **every non final transmission MUST be terminated with this character.**
+
+`!` referred to as `CH_TERMINATE` is a character used to terminate the transmission and let the main module know that there is no more data to be sent.
 
 ***NOTE***
 A data key **MUST** have a value be sent after it!
