@@ -30,7 +30,7 @@ For Ateml AVR boards: **avrdudess** ([Download](https://blog.zakkemble.net/downl
 
 Clone the master branch of the repository or download the latest release [here](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/releases), then unzip the project files somewhere. You should have a directory structure like this:
 
-![Directory structure](https://via.placeholder.com/150)
+![Directory structure](https://github.com/Tobalation/SenseStack/blob/master/Wiki/images/quickstartguide/directorytree.png)
 
 ## 2. Install PlatformIO IDE
 
@@ -40,12 +40,12 @@ Follow the instructions on their website. We recommend using the VS code version
 
 Once you have platformIO installed, add all the folders of each module you want to flash to the current workspace. It should look like this:
 
-![Project structure](https://via.placeholder.com/150)
+![Project structure](https://github.com/Tobalation/SenseStack/blob/master/Wiki/images/quickstartguide/platformio_workspace.png)
 
 ### For the main module
 Connect the main module via USB to your PC. Then open main.cpp in the main module project and click "Upload"
 
-![Uploading](https://via.placeholder.com/150)
+![Uploading](https://github.com/Tobalation/SenseStack/blob/master/Wiki/images/quickstartguide/uploadprocess.png)
 
 Once the process is done, you should see a success message in the terminal window. Once that has completed you can close platformIO and keep the main module plugged in for power to then configure it.
 
@@ -58,24 +58,24 @@ When you are done, you don't need to supply power to the sensor modules separate
 ## 4. Configure the node
 With the node powered up, connect to it via WiFi by searching for it in the WiFi settings of your device. You should see a network called "MainModule-XXXX" (XXXX being numbers)
 
-![Finding the network](https://via.placeholder.com/150)
+![Finding the network](https://github.com/Tobalation/SenseStack/blob/master/Wiki/images/quickstartguide/wifi.png)
 
 
 Connect to that network on your device and navigate to http:///192.168.1.1/_ac You should see the main page.
 
-![Main page](https://via.placeholder.com/150)
+![Main page](https://github.com/Tobalation/SenseStack/blob/master/Wiki/images/quickstartguide/mainpage.png)
 
 Click on "Module configuration" and configure the settings for the node.
 
-![Node config](https://via.placeholder.com/150)
+![Node config](https://github.com/Tobalation/SenseStack/blob/master/Wiki/images/quickstartguide/initialconfig.png)
 
 Upon saving, you should be redirected to the home page to see the current settings.
 
-![Home](https://via.placeholder.com/150)
+![Home](https://github.com/Tobalation/SenseStack/blob/master/Wiki/images/quickstartguide/homepage.png)
 
 Next, click on "Configure New AP" from the menu and add the WiFi network you want the node to connect to.
 
-![WiFi config](https://via.placeholder.com/150)
+![WiFi config](https://github.com/Tobalation/SenseStack/blob/master/Wiki/images/quickstartguide/networks.png)
 
 Once you click save, the main page will be reloaded **with the IP address of the module on the network.**
 
