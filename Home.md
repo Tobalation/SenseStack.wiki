@@ -20,4 +20,6 @@ be added or fixed please let us know.
 
 [Addresses for sensor modules](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Addresses-for-sensor-modules)
 
-[Hardware design and construction](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Hardware-design)
+[Hardware construction](https://github.com/Tobalation/Universal-IoT-hardware-platform-for-sensor-data-collection/wiki/Hardware-design)
+
+[PCB fabrication](https://github.com/Tobalation/SenseStack/wiki/SenseStack-PCB)
