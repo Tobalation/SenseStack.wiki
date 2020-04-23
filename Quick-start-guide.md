@@ -16,7 +16,7 @@ _Optional:_ A smart phone for configuring the node
 
 ### Alternative tools
 
-**THIS SECTION IS A WORK IN PROGRESS**
+If desired, you can compile the firmware for the modules into a binary format and flash them separately to the MCUs.
 
 You can flash the .bin and .hex firmware binaries directly to the MCUs using these tools:
 
