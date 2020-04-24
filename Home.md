@@ -1,5 +1,7 @@
 # Welcome to the SenseStack wiki!
 
+![SenseStack_CG](https://github.com/Tobalation/SenseStack/blob/master/Wiki/images/proto2/proto2-cg.png?raw=true)
+
 This wiki should contain all the necessary information for building, configuring and using a node
 consisting of a main module and sensor module(s) along with all documentation for creating your
 own sensor modules and understanding the system.
