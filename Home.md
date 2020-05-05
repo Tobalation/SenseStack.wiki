@@ -12,7 +12,7 @@ For more detailed usage, see the [User interface guide](https://github.com/Tobal
 
 ## NOTE!
 
-This wiki is still a work in progress, some parts may be missing or outdated. If there is a section that should
+This wiki is still being worked on. Some parts may be missing or outdated. If there is a section that should
 be added or fixed please let us know.
 
 ## Sections for developers
